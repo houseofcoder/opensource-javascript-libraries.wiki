@@ -18,7 +18,7 @@ Lightweight DateTime picker.
 Lightweight date range picker library.
 
 ### Fancybox [http://fancyapps.com/fancybox/3/](http://fancyapps.com/fancybox/3/)
-Responsive, touch-enabled and customizable JavaScript lightbox library. Fancybox is licensed under the GPLv3 license for all open source applications only.
+Responsive, touch-enabled, and customizable JavaScript lightbox library. Fancybox is licensed under the GPLv3 license for all open source applications only.
 
 ### Magnific Popup [https://dimsemenov.com/plugins/magnific-popup/](https://dimsemenov.com/plugins/magnific-popup/)
 Fast, light, and responsive lightbox plugin, for jQuery and Zepto.js.
@@ -53,7 +53,7 @@ Filter & sort magical layouts.
 ### Tether [http://tether.io/](http://tether.io/)
 JavaScript library for efficiently making an absolutely positioned element stay next to another element on the page.
 
-### Jarallax[https://github.com/nk-o/jarallax](https://github.com/nk-o/jarallax)
+### Jarallax [https://github.com/nk-o/jarallax](https://github.com/nk-o/jarallax)
 Smooth parallax scrolling effect for background images, videos.
 
 ### SimpleParallax.js [https://simpleparallax.com/](https://simpleparallax.com/)
