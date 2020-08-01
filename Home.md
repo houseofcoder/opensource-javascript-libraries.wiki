@@ -3,7 +3,7 @@ Welcome to the opensource-javascript-libraries wiki!
 Positioning tooltips and popovers made easy.
 
 ### Typed.js [http://mattboldt.github.io/typed.js/](http://mattboldt.github.io/typed.js/)
-Make intractive typing on webpage
+Make interactive typing animation on the webpage.
 
 ### Jquery Smart wizard [http://techlaboratory.net/jquery-smartwizard](http://techlaboratory.net/jquery-smartwizard)  
 jQuery Smart Wizard is an accessible step wizard plugin for jQuery. Provides a neat and stylish interface for your forms  
@@ -12,19 +12,22 @@ jQuery Smart Wizard is an accessible step wizard plugin for jQuery. Provides a n
 Responsive range slider plugin
 
 ### Isotope [https://isotope.metafizzy.co/](https://isotope.metafizzy.co/)
-Filter & sort magical layouts
+Filter & sort magical layouts.
 
 ### Flatpickr.js [https://flatpickr.js.org/](https://flatpickr.js.org/)
-Lightweight adatetime picker.
+Lightweight DateTime picker.
+
+### Lightpick [https://wakirin.github.io/Lightpick/](https://wakirin.github.io/Lightpick/)
+Lightweight date range picker library.
 
 ### Fancybox [http://fancyapps.com/fancybox/3/](http://fancyapps.com/fancybox/3/)
 Responsive, touch-enabled and customizable JavaScript lightbox library. Fancybox is licensed under the GPLv3 license for all open source applications only.  
 
 ### AOS [https://michalsnik.github.io/aos/](https://michalsnik.github.io/aos/)
-Animate scroll library
+Javascript library to animate elements on your page as you scroll.
 
 ### Clipboardjs [https://clipboardjs.com/](https://clipboardjs.com/)
-A modern approach to copy text to clipboard.
+A modern approach to copy text to the clipboard.
 
 ### Chartjs [https://www.chartjs.org/](https://www.chartjs.org/)
 Simple yet flexible JavaScript charting library.
@@ -49,3 +52,44 @@ Opensource JavaScript library for mobile-friendly interactive maps.
 
 ### Moment JS [https://momentjs.com/](https://momentjs.com/)
 A lightweight JavaScript library for parsing, validating, manipulating, and formatting dates.
+
+### CountUp.js [https://inorganik.github.io/countUp.js/](https://inorganik.github.io/countUp.js/)
+Lightweight JavaScript class that can be used to quickly create animations that display numerical data in a more interesting way.
+
+### Headroom.js [https://wicky.nillia.ms/headroom.js/](https://wicky.nillia.ms/headroom.js/)
+Headroom.js is a lightweight, high-performance JS widget (with no dependencies) that allows you to react to the user's scroll.
+
+### SVGInjector [https://github.com/iconic/SVGInjector](https://github.com/iconic/SVGInjector)
+A fast, caching, dynamic inline SVG DOM injection library
+
+### Autosize [http://www.jacklmoore.com/autosize/](http://www.jacklmoore.com/autosize/)
+A small, stand-alone script to automatically adjust textarea height.
+
+### Simplebar [https://grsmto.github.io/simplebar/](https://grsmto.github.io/simplebar/)
+Custom scrollbars made simple, lightweight, easy to use, and cross-browser.
+
+### List JS [https://listjs.com/](https://listjs.com/)
+Tiny, invisible and simple, yet powerful and incredibly fast vanilla JavaScript that adds search, sort, filters and flexibility to plain HTML lists, tables, or anything.
+
+### List JS [https://select2.org/](https://select2.org/)
+Select2 gives you a customizable select box with support for searching, tagging, remote data sets, infinite scrolling, and many other highly used options.
+
+### Chartist.js [https://gionkunz.github.io/chartist-js/](https://gionkunz.github.io/chartist-js/)
+Chartist.js is a simple responsive charting library built with SVG.
+
+### Custom scrollbar plugin [http://manos.malihu.gr/jquery-custom-content-scroller/](http://manos.malihu.gr/jquery-custom-content-scroller/)
+Highly customizable custom scrollbar jQuery plugin 
+
+### Datatables [https://datatables.net/](https://datatables.net/)
+It is a highly flexible tool, built upon the foundations of progressive enhancement, that adds all of these advanced features to any HTML table.
+
+### Custombox [http://dixso.github.io/custombox/](http://dixso.github.io/custombox/)
+Custombox is a modern dialog library which is highly configurable and easily styleable.
+
+### Animsition [https://listjs.com/](http://git.blivesta.com/animsition/)
+A simple and easy to use jquery plugin for css animated page transitions.
+
+### JQuery lightSlider [http://sachinchoolur.github.io/lightslider/](http://sachinchoolur.github.io/lightslider/)
+JQuery lightSlider is a lightweight responsive Content slider with carousel thumbnails navigation
+
+
