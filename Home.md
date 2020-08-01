@@ -14,6 +14,9 @@ Responsive range slider plugin
 ### Flatpickr.js [https://flatpickr.js.org/](https://flatpickr.js.org/)
 Lightweight DateTime picker.
 
+### Moment JS [https://momentjs.com/](https://momentjs.com/)
+A lightweight JavaScript library for parsing, validating, manipulating, and formatting dates.
+
 ### Lightpick [https://wakirin.github.io/Lightpick/](https://wakirin.github.io/Lightpick/)
 Lightweight date range picker library.
 
@@ -32,8 +35,11 @@ A simple and easy to use jquery plugin for css animated page transitions.
 ### JQuery lightSlider [http://sachinchoolur.github.io/lightslider/](http://sachinchoolur.github.io/lightslider/)
 JQuery lightSlider is a lightweight responsive Content slider with carousel thumbnails navigation
 
-### AOS [https://michalsnik.github.io/aos/](https://michalsnik.github.io/aos/)
-Javascript library to animate elements on your page as you scroll.
+### Owl Carousel 2 [https://owlcarousel2.github.io/OwlCarousel2/](https://owlcarousel2.github.io/OwlCarousel2/)
+Touch-enabled jQuery plugin that lets you create a beautiful responsive carousel slider.
+
+### Flickity [https://flickity.metafizzy.co/](https://flickity.metafizzy.co/)
+For creating touch, responsive, flickable carousels. The open-source license is designed for you to use Flickity to build open source and personal projects.
 
 ### Clipboardjs [https://clipboardjs.com/](https://clipboardjs.com/)
 A modern approach to copy text to the clipboard.
@@ -62,9 +68,6 @@ SimpleParallax.js is a very simple JS library that adds parallax animations on a
 ### Leaflet [https://leafletjs.com/](https://leafletjs.com/)
 Opensource JavaScript library for mobile-friendly interactive maps.
 
-### Moment JS [https://momentjs.com/](https://momentjs.com/)
-A lightweight JavaScript library for parsing, validating, manipulating, and formatting dates.
-
 ### CountUp.js [https://inorganik.github.io/countUp.js/](https://inorganik.github.io/countUp.js/)
 Lightweight JavaScript class that can be used to quickly create animations that display numerical data in a more interesting way.
 
@@ -77,14 +80,17 @@ A fast, caching, dynamic inline SVG DOM injection library
 ### Simplebar [https://grsmto.github.io/simplebar/](https://grsmto.github.io/simplebar/)
 Custom scrollbars made simple, lightweight, easy to use, and cross-browser.
 
+### AOS [https://michalsnik.github.io/aos/](https://michalsnik.github.io/aos/)
+Javascript library to animate elements on your page as you scroll.
+
+### Custom scrollbar plugin [http://manos.malihu.gr/jquery-custom-content-scroller/](http://manos.malihu.gr/jquery-custom-content-scroller/)
+Highly customizable custom scrollbar jQuery plugin.
+
 ### Select2 [https://select2.org/](https://select2.org/)
 Select2 gives you a customizable select box with support for searching, tagging, remote data sets, infinite scrolling, and many other highly used options.
 
 ### Autosize [http://www.jacklmoore.com/autosize/](http://www.jacklmoore.com/autosize/)
 A small, stand-alone script to automatically adjust textarea height.
-
-### Custom scrollbar plugin [http://manos.malihu.gr/jquery-custom-content-scroller/](http://manos.malihu.gr/jquery-custom-content-scroller/)
-Highly customizable custom scrollbar jQuery plugin.
 
 ### Datatables [https://datatables.net/](https://datatables.net/)
 It is a highly flexible tool, built upon the foundations of progressive enhancement, that adds all of these advanced features to any HTML table.
@@ -92,6 +98,23 @@ It is a highly flexible tool, built upon the foundations of progressive enhancem
 ### List JS [https://listjs.com/](https://listjs.com/)
 Tiny, invisible and simple, yet powerful and incredibly fast vanilla JavaScript that adds search, sort, filters and flexibility to plain HTML lists, tables, or anything.
 
+### Particles.js [https://github.com/VincentGarreau/particles.js](https://github.com/VincentGarreau/particles.js)
+A lightweight JavaScript library for creating particles.
 
+### WOW [https://github.com/matthieua/WOW](https://github.com/matthieua/WOW)
+Reveal Animations When You Scroll, this library uses animate.css. You may use this library under the terms of the GPLv3 for opensource projects.
 
+### Animate.css [https://animate.style/](https://animate.style/)
+Animate.css is a library of ready-to-use, cross-browser animations for use in your web projects. Great for emphasis, home pages, sliders, and attention-guiding hints.
 
+### jQuery.scrollTo [https://github.com/flesler/jquery.scrollTo](https://github.com/flesler/jquery.scrollTo)
+Lightweight, cross-browser and highly customizable animated scrolling with jQuery
+
+### Highlight.js [https://highlightjs.org/](https://highlightjs.org/)
+Highlight.js is a syntax highlighter written in JavaScript.
+
+### Prism [https://prismjs.com/](https://prismjs.com/)
+Prism is a lightweight, extensible syntax highlighter.
+
+### Instascan [https://github.com/schmich/instascan](https://github.com/schmich/instascan)
+Real-time webcam-driven HTML5 QR code scanner.
